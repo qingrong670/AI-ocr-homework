@@ -1,0 +1,1 @@
+# AI-ocr-homework
