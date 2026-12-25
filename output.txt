@@ -1,0 +1,90 @@
+===== test1.png =====
+咖啡馆Café
+营业时间Dpe 0:022:00
+TaysSpecad
+今日特供
+Latte
+拿铁の®
+28元
+豆包Al生成
+
+===== test2.png =====
+Telephone:029-888 234
+Email: student@example.edu. cn
+Meeting Note 会议记录
+·Review project schedule
+检查项目进度
+·Prepare slides 准备演示文稿
+· Deadline : Frday
+截止：周五
+豆包Al生成
+
+===== test3.png =====
+Machine Learning Overview
+机器学习概述
+1.机器学习是人工智能的核心分支。
+1. Machine learning is a core branch of artificial intelligence. It focuses on
+learning patterns from data to make predictions or decisions. It is widely used in
+机器学习是人工智能的核心分支，致力于从数据中学习规律并
+image recognition, natural language processing, recommendation systems and
+进行预测或决策。它广泛应用于图像识别、自然语言处理、推荐系
+other fields, promoting the practical application and development of artificial
+统等领域，推动了人工智能的实际应用和发展。
+intelligence.
+2.模型训练需要大量数据集。
+2. Model training requires large datasets. By learning from a large amount
+模型训练需要大量数据集。通过对大量数据的学习，模型能够
+of data, models can capture underlying patterns and features, thus improving
+捕捉到数据中的潜在模式和特征，从而提高其泛化能力。数据的质量
+their generalization ability. The quality and diversity of data are crucial to the
+和多样性对模型的性能至关重要。
+performance of models.
+3.目标函数用于衡量预测误差。
+3. The objective function is used to measure prediction error. It quantifies
+the difference between the model's predictions and the true results. During the
+目标函数用于衡量预测误差。它量化了模型预测结果与真实结
+training process, the model continuously adjusts its parameters through
+果之间的差异。在训练过程中，模型通过优化算法不断调整参数，
+optimization algorithms to minimize the value of the objective function,
+以最小化目标函数的值，从而获得更好的预测效果。
+thereby achieving better prediction performance.
+4.评估指标包括准确率和召回率。
+4. Evaluation metrics include accuracy and recall. Evaluation metrics are
+used to measure the performance of models.
+评估指标用于衡量模型的性能。常见的评估指标包括准确率、
+Common metrics include accuracy, recall, Fl-score, etc. Accuracy
+召回率、F1分数等。准确率衡量模型预测的整体正确性，召回率衡
+measures the overall correctness of the model's predictions, while recall
+量模型对正类样本的识别能力。选择合适的评估指标有助于全面了
+measures the model's ability to identify positive samples. Choosing appropriate
+evaluation metrics helps to comprehensively understand the strengths and
+解模型的优缺点。
+weaknesses of the model.
+指标
+说明
+示例
+准确率
+预测正确的样本数占总样本数的比例
+Accuracy = (TP + TN) / (TP + TN + FP + FN)
+召回率
+实际为正的样本中被正确预测为正的比例
+Recall = TP / (TP + FN)
+F1 分数
+准确率和召回率的调和平均数
+F1=2PR/(P+R)
+豆包A|生成
+
+===== test4.png =====
+人工智能
+Artificial Intelligence
+图像识别
+Image Recognition
+自然语言处理Matural Language Processing
+Al
+智能推荐
+Intelligent Recommendation
+2026秋季课程·示例样张
+豆包Al生成
+
+===== test5.png =====
+Safety
